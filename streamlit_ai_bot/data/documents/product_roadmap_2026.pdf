@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 776 >>
+stream
+BT
+/F1 11 Tf
+54 740 Td
+16 TL
+(AURORA TECH - 2026 AI PLATFORM & PRODUCT ROADMAP) Tj
+T* (Page 1: Q1-Q2 Milestones & Core Platform Upgrades) Tj
+T* () Tj
+T* (Q1 2026 Focus: Low-Latency Streaming & Document Intelligence) Tj
+T* (- Launch Aurora StreamChat v2 built on Streamlit and LangChain LCEL streaming.) Tj
+T* (- Reduce median document ingestion time to 1.4 seconds per 25-page PDF.) Tj
+T* (- Roll out Gemini 3.8 Flash and Gemini Embedding 001 across internal workspaces.) Tj
+T* () Tj
+T* (Q2 2026 Focus: Multi-Tool Autonomous Agents) Tj
+T* (- Ship native tool-calling agents combining semantic document retrieval with) Tj
+T* (  sandboxed AST arithmetic calculation and live inventory inspection.) Tj
+T* (- Achieve 99.95% uptime SLA for the internal AI Assistant gateway.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 666 >>
+stream
+BT
+/F1 11 Tf
+54 740 Td
+16 TL
+(AURORA TECH - 2026 AI PLATFORM & PRODUCT ROADMAP) Tj
+T* (Page 2: Q3-Q4 Budget, Staffing & Enterprise Security) Tj
+T* () Tj
+T* (FY2026 Budget & Staffing Plan:) Tj
+T* (- Total Cloud AI Infrastructure Budget: $4.2 million \(+28% vs FY2025\).) Tj
+T* (- Engineering Hiring Target: 24 Applied AI Engineers and 10 Platform SREs.) Tj
+T* (- Primary R&D Hubs: Austin \(18 hires\), Seattle \(10 hires\), London \(6 hires\).) Tj
+T* () Tj
+T* (Security & Governance Deliverables:) Tj
+T* (- Mandatory secret redaction across all chat logs and telemetry traces.) Tj
+T* (- SOC 2 Type II and ISO 27001 continuous compliance verification completed.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000001144 00000 n 
+0000001270 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1987
+%%EOF

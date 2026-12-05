@@ -1,0 +1,14 @@
+LANGCHAIN STREAMING RAG & AGENT REFERENCE GUIDE
+
+1. Conversational Session Architecture
+In Streamlit applications, every user interaction triggers a full top-to-bottom Python script rerun. To maintain seamless multi-turn chat without losing history or duplicating expensive vector indexing:
+- Initialize `st.session_state.messages` once at startup as a list of `{role, content, sources, tool_trace}` dictionaries.
+- Render all prior messages with `st.chat_message()` on every rerun before handling new `st.chat_input()` submissions.
+- Cache heavy resources (vector indexes and embedding clients) using `st.cache_resource` or file-hash manifests so document ingestion is skipped when files have not changed.
+
+2. Real-Time Token Streaming with LangChain & Streamlit
+LangChain ChatModels implement `.stream()`, yielding `AIMessageChunk` objects incrementally as the LLM generates tokens. Passing a generator that extracts text deltas from `chain.stream(...)` into `st.write_stream()` displays answers progressively in the browser and returns the final concatenated text string for storage in `st.session_state.messages`.
+
+3. RAG vs. Tool-Calling Agent Mode
+- RAG Mode: Embeds the user query, retrieves top-K semantically similar chunks from the vector store, injects them alongside bounded conversation history into a grounded `ChatPromptTemplate`, and streams the response.
+- Agent Mode: Binds structured tools (knowledge base search, safe AST calculator, document inventory) to the LLM so the model can decompose multi-step requests, invoke tools as needed, inspect observations, and stream a verified final response.

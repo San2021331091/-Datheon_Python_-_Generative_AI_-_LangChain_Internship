@@ -1,0 +1,27 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.pytest_tmp/
+.coverage
+htmlcov/
+
+# Generated vector store index and uploaded user docs
+vectorstore/
+data/uploads/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

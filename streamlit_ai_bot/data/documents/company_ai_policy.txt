@@ -1,0 +1,15 @@
+AURORA TECH — AI & ENGINEERING OPERATIONS POLICY (2026)
+
+1. Production AI & Streaming Latency Targets
+All user-facing conversational AI applications at Aurora Tech must stream responses progressively so end users experience low perceived latency. Target Time-To-First-Token (TTFT) is under 500 milliseconds for RAG queries and under 1,200 milliseconds for multi-step tool-calling agents.
+
+2. Retrieval-Augmented Generation (RAG) Standards
+- Chunking: Use LangChain's RecursiveCharacterTextSplitter with a default chunk size of 900 characters and 150-character overlap to preserve sentence continuity across boundaries.
+- Grounding: Every factual answer derived from internal documents must cite its source filename and page number (when available). When the vector database yields no relevant excerpts, the assistant must clearly inform the user instead of fabricating an answer.
+- Security & Credentials: Never commit API keys, .env files, or bearer tokens into Git. Always load credentials via environment variables and redact secret values from logs and UI error banners.
+
+3. Engineering Workspace & Leave Summary
+- Core collaboration hours: 10:00 AM – 3:00 PM local hub time.
+- Hybrid schedule: Tuesdays and Wednesdays on-site (Austin, Seattle, or London hubs); Mondays, Thursdays, and Fridays remote.
+- Annual leave: 22 days of paid time off (PTO) plus 11 public holidays and 10 paid sick days.
+- Learning stipend: $1,800 annually for conferences, technical books, and certifications.
