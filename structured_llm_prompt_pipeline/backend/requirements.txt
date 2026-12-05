@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+openai>=1.60.0
+google-genai>=3.7.0,<4.0.0
+pydantic[email]>=2.10.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.18
+pypdf>=5.1.0
+httpx>=0.28.0
+pytest>=8.3.0

@@ -1,0 +1,40 @@
+{
+  "document_type": "invoice",
+  "invoice_number": "INV-2026-0418",
+  "invoice_date": "2026-11-18",
+  "due_date": "2026-12-18",
+  "seller": {
+    "name": "Nexus Cloud Systems Ltd.",
+    "address": "742 Innovation Parkway, Suite 400, Austin, TX 78701"
+  },
+  "customer": {
+    "name": "Meridian Logistics Group",
+    "billing_address": "1200 Harbor Boulevard, Seattle, WA 98101"
+  },
+  "items": [
+    {
+      "description": "Enterprise API Gateway License (Annual)",
+      "quantity": 2.0,
+      "unit_price": 1250.0,
+      "total": 2500.0
+    },
+    {
+      "description": "LLM Extraction Pipeline Setup & Tuning",
+      "quantity": 1.0,
+      "unit_price": 1800.0,
+      "total": 1800.0
+    },
+    {
+      "description": "Dedicated Support Retainer (Q4 2026)",
+      "quantity": 3.0,
+      "unit_price": 400.0,
+      "total": 1200.0
+    }
+  ],
+  "subtotal": 5500.0,
+  "tax": 420.0,
+  "discount": 250.0,
+  "total_amount": 5670.0,
+  "currency": "USD",
+  "payment_status": "pending"
+}

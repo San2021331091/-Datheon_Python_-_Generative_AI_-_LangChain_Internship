@@ -1,0 +1,13 @@
+John Smith
+Email: john@example.com
+Phone: +880123456789
+Location: Dhaka, Bangladesh
+
+Summary:
+Python developer with experience in AI applications.
+
+Education:
+BSc in Computer Science, ABC University, 2025
+
+Skills:
+Python, Machine Learning, API Integration, Pydantic

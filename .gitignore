@@ -65,3 +65,6 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# Backup of the nested project's Git metadata during repository flattening
+/structured_llm_prompt_pipeline.git-backup/

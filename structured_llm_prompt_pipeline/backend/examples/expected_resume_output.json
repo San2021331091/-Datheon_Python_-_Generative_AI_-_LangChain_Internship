@@ -1,0 +1,87 @@
+{
+  "document_type": "resume",
+  "candidate_name": "Marcus Chen",
+  "email": "marcus.chen@devmail.io",
+  "phone": "+1 (650) 555-0148",
+  "location": "Seattle, WA, USA",
+  "professional_summary": "Staff AI & Backend Engineer with 7 years of experience designing high-throughput Python services, LLM structured extraction pipelines, and cloud-native data platforms.",
+  "education": [
+    {
+      "degree": "B.S. in Computer Science",
+      "institution": "University of Washington",
+      "field_of_study": "Computer Science",
+      "graduation_year": 2019,
+      "gpa": "3.85/4.0"
+    }
+  ],
+  "work_experience": [
+    {
+      "job_title": "Lead AI Engineer",
+      "company": "Veridian Data Labs",
+      "location": "Seattle, WA",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "responsibilities": [
+        "Designed structured LLM document processing pipelines serving 2M+ invoices monthly with 99.4% schema compliance.",
+        "Built FastAPI inference gateways and Pydantic validation guardrails using OpenAI-compatible endpoints.",
+        "Mentored a team of 6 backend and ML engineers."
+      ]
+    },
+    {
+      "job_title": "Senior Python Engineer",
+      "company": "Orbit Financial",
+      "location": "San Francisco, CA",
+      "start_date": "2020-04",
+      "end_date": "2022-12",
+      "responsibilities": [
+        "Implemented automated reconciliation APIs in Python, FastAPI, and PostgreSQL.",
+        "Reduced batch document ingestion latency by 48% through asynchronous workers."
+      ]
+    }
+  ],
+  "technical_skills": [
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "OpenAI SDK",
+    "TypeScript",
+    "Next.js",
+    "PostgreSQL",
+    "Docker",
+    "Kubernetes"
+  ],
+  "soft_skills": [
+    "Technical Leadership",
+    "Cross-Team Collaboration",
+    "Mentorship",
+    "Architecture Design"
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Application Developer",
+      "issuer": "CNCF",
+      "year": 2023
+    },
+    {
+      "name": "AWS Certified Machine Learning - Specialty",
+      "issuer": "Amazon Web Services",
+      "year": 2022
+    }
+  ],
+  "projects": [
+    {
+      "name": "DocuSchema",
+      "description": "Open-source Pydantic JSON schema validator and prompt compiler for LLMs",
+      "technologies": ["Python", "Pydantic", "OpenAI"],
+      "url": "https://github.com/example/docuschema"
+    },
+    {
+      "name": "StreamParse",
+      "description": "Real-time invoice OCR and extraction workbench",
+      "technologies": ["FastAPI", "Next.js", "Docker"],
+      "url": null
+    }
+  ],
+  "languages": ["English", "Mandarin"],
+  "years_of_experience": 7.0
+}

@@ -1,0 +1,37 @@
+MARCUS CHEN
+Email: marcus.chen@devmail.io
+Phone: +1 (650) 555-0148
+Location: Seattle, WA, USA
+
+PROFESSIONAL SUMMARY
+Staff AI & Backend Engineer with 7 years of experience designing high-throughput Python services, LLM structured extraction pipelines, and cloud-native data platforms.
+
+WORK EXPERIENCE
+Lead AI Engineer | Veridian Data Labs | Seattle, WA | 2023-01 - Present
+- Designed structured LLM document processing pipelines serving 2M+ invoices monthly with 99.4% schema compliance.
+- Built FastAPI inference gateways and Pydantic validation guardrails using OpenAI-compatible endpoints.
+- Mentored a team of 6 backend and ML engineers.
+
+Senior Python Engineer | Orbit Financial | San Francisco, CA | 2020-04 - 2022-12
+- Implemented automated reconciliation APIs in Python, FastAPI, and PostgreSQL.
+- Reduced batch document ingestion latency by 48% through asynchronous workers.
+
+EDUCATION
+B.S. in Computer Science | University of Washington | Graduated 2019 | GPA: 3.85/4.0
+
+TECHNICAL SKILLS
+Python, FastAPI, Pydantic, OpenAI SDK, TypeScript, Next.js, PostgreSQL, Docker, Kubernetes
+
+SOFT SKILLS
+Technical Leadership, Cross-Team Collaboration, Mentorship, Architecture Design
+
+CERTIFICATIONS
+- Certified Kubernetes Application Developer (CNCF, 2023)
+- AWS Certified Machine Learning - Specialty (Amazon Web Services, 2022)
+
+PROJECTS
+- DocuSchema: Open-source Pydantic JSON schema validator and prompt compiler for LLMs (Python, Pydantic, OpenAI) - https://github.com/example/docuschema
+- StreamParse: Real-time invoice OCR and extraction workbench (FastAPI, Next.js, Docker)
+
+LANGUAGES
+English, Mandarin

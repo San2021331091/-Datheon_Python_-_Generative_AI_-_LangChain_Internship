@@ -1,0 +1,26 @@
+NEXUS CLOUD SYSTEMS LTD.
+742 Innovation Parkway, Suite 400, Austin, TX 78701
+Billing Inquiries: billing@nexuscloud.example
+
+INVOICE #INV-2026-0418
+Invoice Date: November 18, 2026
+Due Date: December 18, 2026
+Payment Status: Pending
+
+BILL TO:
+Meridian Logistics Group
+Attn: Accounts Payable
+1200 Harbor Boulevard, Seattle, WA 98101
+
+DESCRIPTION                                  QTY    UNIT PRICE      TOTAL
+--------------------------------------------------------------------------
+Enterprise API Gateway License (Annual)        2       $1,250.00   $2,500.00
+LLM Extraction Pipeline Setup & Tuning         1       $1,800.00   $1,800.00
+Dedicated Support Retainer (Q4 2026)           3         $400.00   $1,200.00
+--------------------------------------------------------------------------
+Subtotal:                                                          $5,500.00
+Promotional Discount:                                               -$250.00
+Tax (8.0%):                                                          $420.00
+TOTAL AMOUNT DUE (USD):                                            $5,670.00
+
+Please remit payment via ACH transfer referencing INV-2026-0418.
