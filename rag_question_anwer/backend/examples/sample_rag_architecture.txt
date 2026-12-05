@@ -1,0 +1,15 @@
+RETRIEVAL-AUGMENTED GENERATION (RAG) ARCHITECTURE GUIDE
+
+1. Overview of RAG Pipelines
+Retrieval-Augmented Generation combines dense semantic retrieval with Large Language Model (LLM) synthesis so answers remain grounded in verifiable source documents instead of relying purely on parametric pre-training memory. This approach reduces hallucinations, supports private enterprise files, and produces traceable source citations.
+
+2. Ingestion & Chunking Strategy
+During ingestion, raw files (such as PDF and TXT documents) are parsed into text pages while preserving filename and page-number metadata. Long pages are segmented using RecursiveCharacterTextSplitter, which tries splitting along natural paragraph boundaries ("\n\n"), newlines ("\n"), and sentences before falling back to character boundaries.
+Recommended starter parameters are a chunk size of 1000 characters with a 200-character overlap. Overlap preserves context across adjacent chunk boundaries so key facts spanning a split are still retrieved cleanly.
+
+3. Vector Embeddings & Databases
+Each chunk is transformed into a dense floating-point embedding vector (for example 768 dimensions with Gemini Embedding 001 or 384 dimensions with MiniLM-L6-v2). Vector stores like ChromaDB (HNSW cosine index with metadata filtering and disk persistence) and FAISS (fast local similarity index) store these embeddings alongside original text and metadata.
+
+4. Retrieval & Grounded Answer Generation
+At query time, the user question is embedded with the exact same embedding model and compared against stored chunk vectors to fetch the top-K most relevant passages. Supporting Maximum Marginal Relevance (MMR) balances semantic relevance against diversity to avoid redundant chunks from the same paragraph.
+The retrieved passages are injected into a strict grounding prompt instructing the LLM to cite [Source N] inline and explicitly inform the user when the uploaded documents lack sufficient evidence to answer the question.

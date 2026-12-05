@@ -1,0 +1,17 @@
+AURORA CLOUD CORP. — EMPLOYEE ENGINEERING HANDBOOK (2026 EDITION)
+
+Section 1: Work Hours, Remote Policy, and Leave
+Aurora Cloud Corp. operates on a hybrid engineering schedule. Core collaboration hours are 10:00 AM to 3:00 PM in each team's primary time zone. Engineers are required to work on-site on Tuesdays and Wednesdays at the Austin or Seattle hubs, while Mondays, Thursdays, and Fridays may be worked remotely.
+
+Full-time employees receive 22 days of paid time off (PTO) per calendar year, accrued monthly, plus 11 company holidays and 10 days of paid sick leave. Parental leave is 16 weeks fully paid for all primary and secondary caregivers after 90 days of employment. Unused PTO up to 5 days may roll over to the following year.
+
+Section 2: Security, Credentials, and Data Handling
+All production secrets, API keys, and OAuth tokens must be stored in HashiCorp Vault or cloud secret managers and injected via environment variables. Committing credentials, .env files, or private keys into Git repositories is strictly prohibited.
+Customer-uploaded documents must be scanned for invalid headers, sanitized against path traversal, and isolated per workspace. Sensitive documents are automatically purged after 30 days unless pinned to an active knowledge base.
+
+Section 3: Incident Response and On-Call SLA
+Severity-1 (SEV-1) production outages require initial acknowledgment within 10 minutes via PagerDuty and a status update every 30 minutes until resolution. A blameless postmortem document must be published within 48 hours of incident closure.
+Severity-2 (SEV-2) incidents require acknowledgment within 30 minutes and resolution or mitigation within 4 hours.
+
+Section 4: Equipment and Learning Stipend
+Every engineer receives a $2,500 hardware refresh allowance every three years and an annual $1,800 professional development stipend covering technical books, conferences, cloud certifications, and AI research workshops. Reimbursement claims must be submitted through Expensify within 30 days of purchase with itemized receipts.

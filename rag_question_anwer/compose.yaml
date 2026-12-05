@@ -1,0 +1,14 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - ./.env
+    environment:
+      DEFAULT_VECTOR_STORE: faiss
+      RAG_DATA_DIR: /app/data
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./backend/data:/app/data
+    restart: unless-stopped

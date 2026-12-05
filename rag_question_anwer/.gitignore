@@ -1,0 +1,39 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.pytest_tmp/
+backend/.pytest_tmp/
+.coverage
+htmlcov/
+
+# Local vector stores and uploaded runtime documents
+backend/data/
+data/
+
+# Node.js and Nuxt.js
+node_modules/
+.nuxt/
+.output/
+dist/
+coverage/
+.turbo/
+
+# Logs
+*.log
+logs/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
