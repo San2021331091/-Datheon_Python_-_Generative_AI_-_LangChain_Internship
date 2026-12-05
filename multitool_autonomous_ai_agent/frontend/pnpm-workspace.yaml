@@ -1,0 +1,10 @@
+supportedArchitectures:
+  os:
+    - win32
+  cpu:
+    - x64
+    - wasm32
+overrides:
+  rollup: npm:@rollup/wasm-node@^4.70.0
+allowBuilds:
+  esbuild: true
