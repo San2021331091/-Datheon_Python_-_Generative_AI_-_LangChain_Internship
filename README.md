@@ -2,6 +2,17 @@
 
 An end-to-end AI-powered document analysis application built with **FastAPI**, **Pydantic v2**, the **Google Gen AI Python SDK** and **OpenAI Python SDK via OpenRouter**, and **Next.js + shadcn/ui**. It converts unstructured **invoices** and **resumes** into strictly validated JSON using parameterized prompt templates, few-shot learning, provider-native JSON Schema structured outputs, and automated validation-guided retry correction.
 
+## Internship Project Gallery
+
+This repository contains four AI project tasks. Each screenshot is embedded below as an inline preview; click one only if you want to open it at full size.
+
+| Project | Description | Screenshot preview |
+|---|---|---|
+| [DocuSchema AI — Structured Document Analysis](./structured_llm_prompt_pipeline/) | Extracts invoice and resume data into strictly validated JSON. Includes configurable prompts, Gemini/OpenRouter providers, Pydantic validation with correction retries, a FastAPI API, and a Next.js workbench. | <a href="./structured_llm_prompt_pipeline/screenshots/screenshot-2026-12-05-181139.png"><img src="./structured_llm_prompt_pipeline/screenshots/screenshot-2026-12-05-181139.png" width="360" alt="DocuSchema AI structured extraction workbench"></a> |
+| [DocuMind — RAG Document Workspace](./rag_question_anwer/) | A document question-answering workspace with uploads, semantic retrieval, source-grounded responses, searchable chunks, and retrieval controls. Built with a Nuxt frontend and FastAPI backend. | <a href="./rag_question_anwer/screenshots/Screenshot%202026-12-05%20222832.png"><img src="./rag_question_anwer/screenshots/Screenshot%202026-12-05%20222832.png" width="360" alt="DocuMind RAG document workspace"></a> |
+| [Tool-Calling Research Agent](./multitool_autonomous_ai_agent/) | A LangChain agent that can search the web with Tavily, calculate safely, and read approved workspace files. Includes a CLI and a FastAPI/Nuxt chat app using OpenRouter. | <a href="./multitool_autonomous_ai_agent/screenshots/screenshot-2026-12-06-000706.png"><img src="./multitool_autonomous_ai_agent/screenshots/screenshot-2026-12-06-000706.png" width="360" alt="Tool-calling research agent chat and calculator trace"></a> |
+| [AuroraBot — Streaming RAG & Agent Chat](./streamlit_ai_bot/) | A Streamlit chat app for document RAG and tool-using agent workflows, with document uploads, streamed responses, citations, conversation history, and document-search/calculator tools. | <a href="./streamlit_ai_bot/screenshots/screenshot-2026-12-06-010527.png"><img src="./streamlit_ai_bot/screenshots/screenshot-2026-12-06-010527.png" width="360" alt="AuroraBot streaming RAG and agent interface"></a> |
+
 ## Project Structure
 
 ```text
