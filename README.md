@@ -17,3 +17,22 @@ Python · Generative AI · LangChain · FastAPI · LLMs · RAG
 
 ---
 
+
+
+## Updated Screenshots
+
+### AuroraBot
+
+![AuroraBot updated screenshot](streamlit_ai_bot/screenshots/aurorabot-2026-12-29.png)
+
+### DocuSchema
+
+![DocuSchema updated screenshot](structured_llm_prompt_pipeline/screenshots/docuschema-2026-12-29.png)
+
+### DocuMind
+
+![DocuMind updated screenshot](rag_question_anwer/screenshots/documind-2026-12-29.png)
+
+### Tool-Calling Research Agent
+
+![Tool-Calling updated screenshot](multitool_autonomous_ai_agent/screenshots/tool-calling-2026-12-29.png)
