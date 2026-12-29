@@ -427,6 +427,8 @@ No specific license is declared for this project in the inspected project direct
 
 ## Screenshots
 
+<a href="./screenshots/documind-2026-12-29.png"><img src="./screenshots/documind-2026-12-29.png" width="420" alt="DocuMind updated screenshot"></a>
+
 <a href="./screenshots/Screenshot%202026-12-05%20222832.png"><img src="./screenshots/Screenshot%202026-12-05%20222832.png" width="420" alt="Screenshot 1"></a>
 <a href="./screenshots/Screenshot%202026-12-05%20222849.png"><img src="./screenshots/Screenshot%202026-12-05%20222849.png" width="420" alt="Screenshot 2"></a>
 <a href="./screenshots/Screenshot%202026-12-05%20223312.png"><img src="./screenshots/Screenshot%202026-12-05%20223312.png" width="420" alt="Screenshot 3"></a>
