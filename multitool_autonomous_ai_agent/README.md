@@ -122,6 +122,8 @@ handling. Agent/API tests use fake models and do not call live APIs.
 
 ## Screenshots
 
+<a href="./screenshots/tool-calling-2026-12-29.png"><img src="./screenshots/tool-calling-2026-12-29.png" width="420" alt="Tool-Calling updated screenshot"></a>
+
 <a href="./screenshots/screenshot-2026-12-05-235358.png"><img src="./screenshots/screenshot-2026-12-05-235358.png" width="420" alt="Screenshot 1"></a>
 <a href="./screenshots/screenshot-2026-12-05-235428.png"><img src="./screenshots/screenshot-2026-12-05-235428.png" width="420" alt="Screenshot 2"></a>
 <a href="./screenshots/screenshot-2026-12-06-000706.png"><img src="./screenshots/screenshot-2026-12-06-000706.png" width="420" alt="Screenshot 3"></a>
