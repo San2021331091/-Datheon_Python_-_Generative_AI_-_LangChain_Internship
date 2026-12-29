@@ -122,7 +122,7 @@ async function askAgent(value = question.value) {
 :root {
   color-scheme: dark;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: #0c0f12;
+  background: radial-gradient(900px 450px at 15% -10%,rgba(34,197,94,.16),transparent),radial-gradient(700px 350px at 90% 0,rgba(59,130,246,.14),transparent),#0c0f12;
   color: #eef1f0;
   font-synthesis: none;
 }

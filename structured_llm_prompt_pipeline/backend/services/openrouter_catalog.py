@@ -43,7 +43,7 @@ class OpenRouterModelCatalog:
                 try:
                     models = self._fetch_free_gpt_models()
                     status = "available"
-                except (httpx.HTTPError, ValueError, TypeError, KeyError):
+                except (httpx.HTTPError, httpx.InvalidURL, ValueError, TypeError, KeyError):
                     # Keep the existing curated options available if catalog lookup fails.
                     status = "unavailable"
 

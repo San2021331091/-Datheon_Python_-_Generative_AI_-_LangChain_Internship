@@ -397,12 +397,13 @@ def main() -> None:
     st.markdown(
         """
         <style>
+        .stApp{background:radial-gradient(900px 450px at 15% -10%,rgba(124,58,237,.18),transparent),radial-gradient(700px 350px at 90% 0,rgba(14,165,233,.14),transparent)}
         .block-container {
             padding: 1.5rem clamp(1rem, 3vw, 2rem) 2rem;
             max-width: 1080px;
         }
         div[data-testid="stChatMessage"] {
-            border-radius: 0.75rem;
+            border-radius: 1rem; box-shadow:0 8px 30px rgba(0,0,0,.08);
             padding: 0.65rem 0.9rem;
         }
         @media (max-width: 640px) {

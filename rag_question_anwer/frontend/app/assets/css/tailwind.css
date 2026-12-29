@@ -85,3 +85,7 @@
     font-family: var(--font-sans);
   }
 }
+
+/* Advanced polish */
+body{background:radial-gradient(1000px 500px at 20% -10%,rgba(124,58,237,.14),transparent),radial-gradient(800px 400px at 90% 0,rgba(14,165,233,.12),transparent),var(--background)}
+button{transition:all .2s ease} button:hover{transform:translateY(-1px)}

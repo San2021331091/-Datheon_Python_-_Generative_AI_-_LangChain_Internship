@@ -128,3 +128,6 @@
     @apply font-sans;
   }
 }
+/* Advanced polish */
+body{background:radial-gradient(1000px 500px at 15% -10%,rgba(249,115,22,.14),transparent),radial-gradient(800px 400px at 90% 0,rgba(59,130,246,.12),transparent),var(--background)}
+button{transition:all .2s ease} button:hover{transform:translateY(-1px)}

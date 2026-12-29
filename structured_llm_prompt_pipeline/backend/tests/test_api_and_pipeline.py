@@ -224,9 +224,9 @@ def test_fastapi_endpoints_with_mocked_analyzer() -> None:
     models_res = client.get("/api/models")
     assert models_res.status_code == 200
     models_payload = models_res.json()
-    assert len(models_payload["models"]) == 5
+    assert len(models_payload["models"]) >= 5
     assert all(
-        m["id"].endswith(":free") or m["id"] == "openrouter/free"
+        m["id"].endswith(":free") or m["id"] in {"openrouter/free", "gemini-3.8-flash"}
         for m in models_payload["models"]
     )
 

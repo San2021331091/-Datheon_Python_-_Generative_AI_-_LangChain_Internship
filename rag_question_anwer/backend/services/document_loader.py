@@ -154,8 +154,9 @@ class DocumentLoaderService:
                 last_error = exc
                 continue
             except Exception as exc:
+                # TextLoader wraps decode failures in a generic error; try next encoding.
                 last_error = exc
-                break
+                continue
 
         raise DocumentLoadError(
             f"Failed to read text document '{filename}': {last_error or 'decoding error'}",
