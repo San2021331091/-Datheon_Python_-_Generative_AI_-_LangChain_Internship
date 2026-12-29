@@ -127,6 +127,9 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. Next.js pro
 
 ## Screenshots
 
-| # | Screenshot |
-| --- | --- |
-| 1 | [Open the screenshots folder](screenshots/) |
+<a href="./screenshots/screenshot-2026-12-05-175957.png"><img src="./screenshots/screenshot-2026-12-05-175957.png" width="420" alt="Screenshot 1"></a>
+<a href="./screenshots/screenshot-2026-12-05-180127.png"><img src="./screenshots/screenshot-2026-12-05-180127.png" width="420" alt="Screenshot 2"></a>
+<a href="./screenshots/screenshot-2026-12-05-180433.png"><img src="./screenshots/screenshot-2026-12-05-180433.png" width="420" alt="Screenshot 3"></a>
+<a href="./screenshots/screenshot-2026-12-05-181139.png"><img src="./screenshots/screenshot-2026-12-05-181139.png" width="420" alt="Screenshot 4"></a>
+<a href="./screenshots/screenshot-2026-12-05-18123774.png"><img src="./screenshots/screenshot-2026-12-05-18123774.png" width="420" alt="Screenshot 5"></a>
+<a href="./screenshots/screenshot-2026-12-05-18683.png"><img src="./screenshots/screenshot-2026-12-05-18683.png" width="420" alt="Screenshot 6"></a>
