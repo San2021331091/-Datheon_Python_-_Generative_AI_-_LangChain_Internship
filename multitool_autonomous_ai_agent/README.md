@@ -119,3 +119,10 @@ python -m pytest -q
 Tests cover calculator allow/deny cases, workspace path protections, file
 limits and decoding, multiple tool calls, API responses, and iteration-limit
 handling. Agent/API tests use fake models and do not call live APIs.
+
+## Screenshots
+
+<a href="./screenshots/screenshot-2026-12-05-235358.png"><img src="./screenshots/screenshot-2026-12-05-235358.png" width="420" alt="Screenshot 1"></a>
+<a href="./screenshots/screenshot-2026-12-05-235428.png"><img src="./screenshots/screenshot-2026-12-05-235428.png" width="420" alt="Screenshot 2"></a>
+<a href="./screenshots/screenshot-2026-12-06-000706.png"><img src="./screenshots/screenshot-2026-12-06-000706.png" width="420" alt="Screenshot 3"></a>
+<a href="./screenshots/screenshot-2026-12-06-000947.png"><img src="./screenshots/screenshot-2026-12-06-000947.png" width="420" alt="Screenshot 4"></a>
