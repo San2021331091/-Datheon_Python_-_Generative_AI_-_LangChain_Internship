@@ -77,3 +77,12 @@ Open [http://localhost:8501](http://localhost:8501) in your browser.
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v
 ```
+
+## Screenshots
+
+<a href="./screenshots/screenshot-2026-12-06-005931.png"><img src="./screenshots/screenshot-2026-12-06-005931.png" width="420" alt="Screenshot 1"></a>
+<a href="./screenshots/screenshot-2026-12-06-010527.png"><img src="./screenshots/screenshot-2026-12-06-010527.png" width="420" alt="Screenshot 2"></a>
+<a href="./screenshots/screenshot-2026-12-06-010555.png"><img src="./screenshots/screenshot-2026-12-06-010555.png" width="420" alt="Screenshot 3"></a>
+<a href="./screenshots/screenshot-2026-12-06-011109.png"><img src="./screenshots/screenshot-2026-12-06-011109.png" width="420" alt="Screenshot 4"></a>
+<a href="./screenshots/screenshot-2026-12-06-011128.png"><img src="./screenshots/screenshot-2026-12-06-011128.png" width="420" alt="Screenshot 5"></a>
+<a href="./screenshots/screenshot-2026-12-06-011152.png"><img src="./screenshots/screenshot-2026-12-06-011152.png" width="420" alt="Screenshot 6"></a>
