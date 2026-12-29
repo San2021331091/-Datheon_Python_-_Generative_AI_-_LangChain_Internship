@@ -424,3 +424,10 @@ No specific license is declared for this project in the inspected project direct
 <p align="center">
   <strong>Built with ❤️ using Python, LangChain, and Generative AI.</strong>
 </p>
+
+## Screenshots
+
+<a href="./screenshots/Screenshot%202026-12-05%20222832.png"><img src="./screenshots/Screenshot%202026-12-05%20222832.png" width="420" alt="Screenshot 1"></a>
+<a href="./screenshots/Screenshot%202026-12-05%20222849.png"><img src="./screenshots/Screenshot%202026-12-05%20222849.png" width="420" alt="Screenshot 2"></a>
+<a href="./screenshots/Screenshot%202026-12-05%20223312.png"><img src="./screenshots/Screenshot%202026-12-05%20223312.png" width="420" alt="Screenshot 3"></a>
+<a href="./screenshots/Screenshot%202026-12-05%20223326.png"><img src="./screenshots/Screenshot%202026-12-05%20223326.png" width="420" alt="Screenshot 4"></a>
