@@ -127,6 +127,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. Next.js pro
 
 ## Screenshots
 
+<a href="./screenshots/docuschema-2026-12-29.png"><img src="./screenshots/docuschema-2026-12-29.png" width="420" alt="DocuSchema updated screenshot"></a>
+
 <a href="./screenshots/screenshot-2026-12-05-175957.png"><img src="./screenshots/screenshot-2026-12-05-175957.png" width="420" alt="Screenshot 1"></a>
 <a href="./screenshots/screenshot-2026-12-05-180127.png"><img src="./screenshots/screenshot-2026-12-05-180127.png" width="420" alt="Screenshot 2"></a>
 <a href="./screenshots/screenshot-2026-12-05-180433.png"><img src="./screenshots/screenshot-2026-12-05-180433.png" width="420" alt="Screenshot 3"></a>
