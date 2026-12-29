@@ -80,6 +80,8 @@ Open [http://localhost:8501](http://localhost:8501) in your browser.
 
 ## Screenshots
 
+<a href="./screenshots/aurorabot-2026-12-29.png"><img src="./screenshots/aurorabot-2026-12-29.png" width="420" alt="AuroraBot updated screenshot"></a>
+
 <a href="./screenshots/screenshot-2026-12-06-005931.png"><img src="./screenshots/screenshot-2026-12-06-005931.png" width="420" alt="Screenshot 1"></a>
 <a href="./screenshots/screenshot-2026-12-06-010527.png"><img src="./screenshots/screenshot-2026-12-06-010527.png" width="420" alt="Screenshot 2"></a>
 <a href="./screenshots/screenshot-2026-12-06-010555.png"><img src="./screenshots/screenshot-2026-12-06-010555.png" width="420" alt="Screenshot 3"></a>
